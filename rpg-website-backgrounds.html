@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beards & Dragons | RPG Tools</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>">
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<style>
+body{margin:0;padding:0;background-color:#111827;color:#f3f4f6;font-family:system-ui,-apple-system,sans-serif}
+.gradient-text{background:linear-gradient(90deg,#a855f7,#ec4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-link{position:relative;color:#d1d5db;text-decoration:none;padding:0.5rem 0;display:inline-block}
+.nav-link::after{content:'';position:absolute;width:0;height:2px;bottom:0;left:0;background:#a855f7;transition:width 0.3s}
+.nav-link:hover{color:#fff}
+.nav-link:hover::after{width:100%}
+.card-hover{transition:all 0.3s ease}
+.card-hover:hover{transform:translateY(-5px);box-shadow:0 20px 25px -5px rgba(168,85,247,0.3)}
+.btn-cta{position:relative;overflow:hidden;transition:all 0.3s;display:inline-block;padding:1rem 2rem;border-radius:0.5rem;font-weight:500;text-decoration:none;text-align:center}
+.btn-cta::before{content:'';position:absolute;top:50%;left:50%;width:0;height:0;border-radius:50%;background:rgba(255,255,255,0.2);transform:translate(-50%,-50%);transition:width 0.6s,height 0.6s}
+.btn-cta:hover::before{width:300px;height:300px}
+.btn-cta:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(168,85,247,0.4)}
+#mobile-menu{max-height:0;overflow:hidden;transition:max-height 0.4s,opacity 0.3s;opacity:0}
+#mobile-menu.show{max-height:500px;opacity:1}
+.badge-free{animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.8;transform:scale(1.05)}}
+.bg-image{background-size:cover;background-position:center;background-repeat:no-repeat;position:relative}
+.bg-overlay{position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(17,24,39,0.85)}
+.section-content{position:relative;z-index:1}
+</style>
+</head>
+<body>
+
+<nav style="background-color:#1f2937;border-bottom:1px solid #374151;position:sticky;top:0;z-index:50">
+<div style="max-width:1280px;margin:0 auto;padding:0.75rem 1rem">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<div style="display:flex;align-items:center;gap:0.5rem">
+<a href="#" class="gradient-text" style="font-size:1.25rem;font-weight:700;text-decoration:none">Beards & Dragons</a>
+</div>
+<div style="display:none;gap:2rem" class="desktop-menu">
+<a href="#html-tools" class="nav-link">HTML Tools</a>
+<a href="#toolkits" class="nav-link">Toolkits</a>
+<a href="#one-page-rpgs" class="nav-link">One Page RPGs</a>
+<a href="#tables" class="nav-link">Tables</a>
+<a href="#rpgs" class="nav-link">RPGs</a>
+<a href="#contact" class="nav-link">Contact</a>
+</div>
+<button id="mobile-menu-button" style="color:#fff;font-size:1.5rem;border:none;background:none;cursor:pointer" class="mobile-button">☰</button>
+</div>
+</div>
+<div id="mobile-menu" style="background-color:#1f2937;padding:0 1rem">
+<div style="display:flex;flex-direction:column;gap:0.75rem;padding:1rem 0">
+<a href="#html-tools" class="nav-link">HTML Tools</a>
+<a href="#toolkits" class="nav-link">Toolkits</a>
+<a href="#one-page-rpgs" class="nav-link">One Page RPGs</a>
+<a href="#tables" class="nav-link">Tables</a>
+<a href="#rpgs" class="nav-link">RPGs</a>
+<a href="#contact" class="nav-link">Contact</a>
+</div>
+</div>
+</nav>
+
+<!-- HERO SECTION con imagen de fondo -->
+<section class="bg-image" style="padding:5rem 1rem;background-image:url('TU_URL_HERO_AQUI')">
+<div class="bg-overlay"></div>
+<div style="max-width:1280px;margin:0 auto;text-align:center" class="section-content">
+<h1 style="font-size:3rem;font-weight:700;margin-bottom:1rem">Beards <span class="gradient-text">and Dragons</span></h1>
+<p style="font-size:1.25rem;color:#d1d5db;margin-bottom:2rem;max-width:768px;margin-left:auto;margin-right:auto">Toolkits, generators, tables, oracles and original RPG's</p>
+<div style="display:flex;flex-direction:column;gap:1rem;align-items:center">
+<a href="#html-tools" class="btn-cta" style="background-color:#9333ea;color:#fff">Explore</a>
+</div>
+</div>
+</section>
+
+<main style="max-width:1280px;margin:0 auto;padding:3rem 1rem">
+
+<!-- HTML TOOLS SECTION con imagen de fondo -->
+<section id="html-tools" class="bg-image" style="margin-bottom:5rem;padding:3rem 2rem;border-radius:1rem;background-image:url('TU_URL_HTML_TOOLS_AQUI')">
+<div class="bg-overlay" style="border-radius:1rem"></div>
+<div class="section-content">
+<div style="display:flex;align-items:center;gap:1rem;margin-bottom:2rem">
+<h2 class="gradient-text" style="font-size:1.875rem;font-weight:700">HTML Tools</h2>
+<span style="background-color:#6b21a8;color:#e9d5ff;font-size:0.75rem;font-weight:600;padding:0.25rem 0.625rem;border-radius:0.25rem">NEW</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem">
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/gkQP14Y7/3365364-A-91-FB-4105-9438-FDC993-B9-CD48.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Fantasy Companion</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">HTML tools for fantasy RPG campaigns.</p>
+<a href="https://legacy.drivethrurpg.com/product/538107/The-complete-HTML-Suite-for-Fantasy-RPGs-i-hope-so?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/pX4t3kWb/8-D168950-0726-4296-A359-00-B4852-E4-DCE.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Lone Wolf Oracle</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Solo RPG tools for solo adventuring.</p>
+<a href="https://legacy.drivethrurpg.com/product/539475/LONE-WOLF-THE-COMPLETE-HTML-ORACLE-i-hope-so?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TOOLKITS SECTION con imagen de fondo -->
+<section id="toolkits" class="bg-image" style="margin-bottom:5rem;padding:3rem 2rem;border-radius:1rem;background-image:url('TU_URL_TOOLKITS_AQUI')">
+<div class="bg-overlay" style="border-radius:1rem"></div>
+<div class="section-content">
+<h2 class="gradient-text" style="font-size:1.875rem;font-weight:700;margin-bottom:2rem">Toolkits</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem">
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background:linear-gradient(135deg,#2563eb,#9333ea)"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Superheroes</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Toolkit for creating and managing superhero campaigns.</p>
+<a href="#" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background:url('https://i.postimg.cc/j2PpzYfQ/B0695-D2-F-C029-4-FB7-A136-F2-F122614-EE9.png');background-size:cover;background-position:center"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Horror</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Toolkit for terrifying horror RPG sessions.</p>
+<a href="https://legacy.drivethrurpg.com/product/537261/THE-COMPLETE-HORROR-GAMEMASTERS-TOOLKIT-i-hope-so?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background:url('https://i.postimg.cc/wxNYKLG4/6-B378-E6-A-81-D1-4-B90-B4-F6-EF707333-A1-B9.png');background-size:cover;background-position:center"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Postapocalyptic</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Toolkit for surviving in a ruined world.</p>
+<a href="https://legacy.drivethrurpg.com/product/535954/THE-COMPLETE-POST-APOCALYPTIC-GAME-MASTERS-TOOLKIT-i-hope-so?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background:url('https://i.postimg.cc/zDhYmKcQ/Wild-West-cover.jpg');background-size:cover;background-position:center"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Wild West</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Toolkit for wild west themed RPGs.</p>
+<a href="https://legacy.drivethrurpg.com/product/541001/THE-COMPLETE-WILD-WEST-GAMEMASTERS-TOOLKIT-i-hope-so?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/X78Vh9ZC/7-B7-F1925-558-A-4-F20-815-B-4-D779-D0-E1-C88.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Cyberpunk</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">High-tech low-life RPG resources Toolkit.</p>
+<a href="https://legacy.drivethrurpg.com/product/540293/THE-COMPLETE-CYBERPUNK-GAMEMASTERS-TOOLKIT-i-hope-so?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/59zWcLRR/93-B93-E98-06-AA-4369-843-F-8903-CC19389-B.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Scifi</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Toolkit for space exploration and alien encounters.</p>
+<a href="https://legacy.drivethrurpg.com/product/534435/THE-COMPLETE-SCIFI-GAME-MASTERS-TOOLKIT-i-hope-so?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ONE PAGE RPGS SECTION -->
+<section id="one-page-rpgs" style="margin-bottom:5rem">
+<h2 class="gradient-text" style="font-size:1.875rem;font-weight:700;margin-bottom:2rem">One Page RPGs</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem">
+<div class="card-hover" style="background-color:#1f2937;border-radius:0.75rem;padding:1.5rem;border:1px solid #374151">
+<div style="background-color:#581c87;padding:0.75rem;border-radius:0.5rem;margin-bottom:1rem;display:inline-block"><span style="color:#c084fc;font-size:1.5rem">📄</span></div>
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Mashups</h3>
+<p style="color:#9ca3af;margin-bottom:1rem;font-size:0.875rem">A story about epic heroes where you are NOT an epic hero.</p>
+<a href="https://legacy.drivethrurpg.com/product/373065/Mashups?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none;font-size:0.875rem">Get on DriveThruRPG</a>
+</div>
+<div class="card-hover" style="background-color:#1f2937;border-radius:0.75rem;padding:1.5rem;border:1px solid #374151">
+<div style="background-color:#581c87;padding:0.75rem;border-radius:0.5rem;margin-bottom:1rem;display:inline-block"><span style="color:#c084fc;font-size:1.5rem">📄</span></div>
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">DnD in the 90's</h3>
+<p style="color:#9ca3af;margin-bottom:1rem;font-size:0.875rem">Nostalgic RPG about roleplaying in the 90's.</p>
+<a href="https://legacy.drivethrurpg.com/product/370450/DD-in-the-90s?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none;font-size:0.875rem">Get on DriveThruRPG</a>
+</div>
+</div>
+</section>
+
+<!-- RANDOM TABLES SECTION con imagen de fondo -->
+<section id="tables" class="bg-image" style="margin-bottom:5rem;padding:3rem 2rem;border-radius:1rem;background-image:url('TU_URL_TABLES_AQUI')">
+<div class="bg-overlay" style="border-radius:1rem"></div>
+<div class="section-content">
+<h2 class="gradient-text" style="font-size:1.875rem;font-weight:700;margin-bottom:2rem">Random Tables</h2>
+<div style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;padding:1.5rem;border:1px solid #374151">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-bottom:1.5rem">
+<div>
+<div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:0.5rem">
+<h3 style="font-size:1.125rem;font-weight:600;display:flex;align-items:center"><span style="color:#a855f7;margin-right:0.5rem">📋</span>100 Pumpkin Adventure Seeds</h3>
+<span class="badge-free" style="background-color:#16a34a;color:#fff;font-size:0.75rem;font-weight:700;padding:0.25rem 0.75rem;border-radius:9999px;flex-shrink:0;margin-left:0.5rem">FREE</span>
+</div>
+<p style="color:#9ca3af;font-size:0.875rem;margin-bottom:0.75rem">Pumkin adventure seeds for your Halloween games.</p>
+<a href="https://legacy.drivethrurpg.com/product/540985/100-Halloween-Pumkin-themed-adventure-seeds?cPath=31093_55015" target="_blank" style="color:#a855f7;text-decoration:none;font-size:0.875rem">Get on DriveThruRPG →</a>
+</div>
+<div>
+<div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:0.5rem">
+<h3 style="font-size:1.125rem;font-weight:600;display:flex;align-items:center"><span style="color:#a855f7;margin-right:0.5rem">📋</span>100 Space Cantina Rumors</h3>
+<span class="badge-free" style="background-color:#16a34a;color:#fff;font-size:0.75rem;font-weight:700;padding:0.25rem 0.75rem;border-radius:9999px;flex-shrink:0;margin-left:0.5rem">FREE</span>
+</div>
+<p style="color:#9ca3af;font-size:0.875rem;margin-bottom:0.75rem">Rumors in Space Canteens</p>
+<a href="https://legacy.drivethrurpg.com/product/539483/100-Galactic-Tavern-Rumors?cPath=31093_55015" target="_blank" style="color:#a855f7;text-decoration:none;font-size:0.875rem">Get on DriveThruRPG →</a>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem">
+<div>
+<h3 style="font-size:1.125rem;font-weight:600;margin-bottom:0.5rem;display:flex;align-items:center"><span style="color:#a855f7;margin-right:0.5rem">📋</span>7 d100 Spooky Wild West Tables</h3>
+<p style="color:#9ca3af;font-size:0.875rem;margin-bottom:0.75rem">Creepy tables for the Wild and Weird West</p>
+<a href="https://legacy.drivethrurpg.com/product/540986/7-d100-Wild-West-Spooky-tables?cPath=31093_55015" target="_blank" style="color:#a855f7;text-decoration:none;font-size:0.875rem">Get on DriveThruRPG →</a>
+</div>
+<div>
+<h3 style="font-size:1.125rem;font-weight:600;margin-bottom:0.5rem;display:flex;align-items:center"><span style="color:#a855f7;margin-right:0.5rem">📋</span>7 d100 Halloween Tables</h3>
+<p style="color:#9ca3af;font-size:0.875rem;margin-bottom:0.75rem">Spooky tables!</p>
+<a href="https://legacy.drivethrurpg.com/product/539942/7-d100-spooky-tables?cPath=31093_55015" target="_blank" style="color:#a855f7;text-decoration:none;font-size:0.875rem">Get on DriveThruRPG →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FEATURED RPG SYSTEMS SECTION -->
+<section id="rpgs" style="margin-bottom:5rem">
+<h2 class="gradient-text" style="font-size:1.875rem;font-weight:700;margin-bottom:2rem">Featured RPG Systems</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem">
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/4xyQHbVb/D726-D33-C-0-ECB-4278-B7-F5-197-D0-E870688.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">TAG</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">The minimalist RPG system for any genre. Homemade with love</p>
+<a href="https://legacy.drivethrurpg.com/product/530986/TAG-Universal-RPG-System?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/zGvFHSKk/5-C786-A52-7345-4576-87-A6-6867-E9546-FF1.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">TAG Superpowers</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Superhero RPG kit for the TAG system.</p>
+<a href="https://legacy.drivethrurpg.com/product/533539/TAG-Magic-and-Superpowers?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/BnbBPcH2/D753-CC8-D-399-B-4965-801-D-9-FFE7-BECDC48.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">TAG Horror</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Horror RPG kit for the TAG system.</p>
+<a href="https://legacy.drivethrurpg.com/product/537781/TAG-HORROR?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/XYKBJrDV/8849-B252-88-EB-405-C-AA5-F-5-C0-C92-FB7514.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Dino Force</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">FATE module of K9 modern action with Dinos instead of dogs. Yeah seriously</p>
+<a href="https://legacy.drivethrurpg.com/product/536889/Dino-Force-ENGLISH?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/QdZWhQSL/BC03-A887-07-C2-4-EE7-9229-29-E5-C24-E2384.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Hellsurfers</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Tactical rpg of smashing bugs and democracy spreading.</p>
+<a href="https://legacy.drivethrurpg.com/product/528968/Hellsurfers-tactical-rpg-of-smashing-bugs-and-democracy-spreading?src=hottest_filtered" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+<div class="card-hover" style="background-color:rgba(31,41,55,0.95);border-radius:0.75rem;overflow:hidden;border:1px solid #374151">
+<div style="height:12rem;background-image:url('https://i.postimg.cc/zGwHByPq/B4-FA39-D6-F63-F-4-D8-D-B22-B-C39-D070-BD1-E6.png');background-size:cover;background-position:center;background-repeat:no-repeat"></div>
+<div style="padding:1.5rem">
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.5rem">Decked System Fantasy</h3>
+<p style="color:#9ca3af;margin-bottom:1rem">Diceless system, card-based fantasy RPG system.</p>
+<a href="https://legacy.drivethrurpg.com/product/494656/Decked-System-Fantasy?cPath=31093_55016" target="_blank" style="color:#a855f7;text-decoration:none">View on DriveThruRPG →</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" style="margin-bottom:5rem">
+<h2 class="gradient-text" style="font-size:1.875rem;font-weight:700;margin-bottom:2rem">Get in Touch</h2>
+<div style="background-color:#1f2937;border-radius:0.75rem;padding:2rem;border:1px solid #374151">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem">
+<div>
+<h3 style="font-size:1.25rem;font-weight:600;margin-bottom:1rem">Send us your suggestions or anything</h3>
+<p style="color:#9ca3af;margin-bottom:1.5rem">Have questions, suggestions, or want to collaborate? Reach out to us!</p>
+<div style="display:flex;flex-direction:column;gap:1rem">
+<div style="display:flex;align-items:center">
+<div style="background-color:#581c87;padding:0.5rem;border-radius:0.5rem;margin-right:1rem"><span style="color:#c084fc;font-size:1.25rem">✉️</span></div>
+<div><p style="color:#9ca3af;font-size:0.875rem;margin:0">Email us at</p><p style="margin:0"><a href="mailto:lthaakonsport@gmail.com" style="color:#a855f7;text-decoration:none">lthaakonsport@gmail.com</a></p></div>
+</div>
+</div>
+</div>
+<div>
+<div style="display:flex;flex-direction:column;gap:1rem">
+<div><label style="display:block;color:#d1d5db;margin-bottom:0.5rem">Your Name</label><input type="text" id="contact-name" style="width:100%;background-color:#374151;border:1px solid #4b5563;border-radius:0.5rem;padding:0.5rem 1rem;color:#fff" required></div>
+<div><label style="display:block;color:#d1d5db;margin-bottom:0.5rem">Email Address</label><input type="email" id="contact-email" style="width:100%;background-color:#374151;border:1px solid #4b5563;border-radius:0.5rem;padding:0.5rem 1rem;color:#fff" required></div>
+<div><label style="display:block;color:#d1d5db;margin-bottom:0.5rem">Message</label><textarea rows="4" id="contact-message" style="width:100%;background-color:#374151;border:1px solid #4b5563;border-radius:0.5rem;padding:0.5rem 1rem;color:#fff;resize:vertical" required></textarea></div>
+<a href="mailto:lthaakonsport@gmail.com" style="background-color:#9333ea;color:#fff;padding:0.75rem 1.5rem;border-radius:0.5rem;font-weight:500;width:100%;border:none;cursor:pointer;text-decoration:none;display:block;text-align:center">Send Message</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer style="background-color:#1f2937;border-top:1px solid #374151;padding:2rem 0">
+<div style="max-width:1280px;margin:0 auto;padding:0 1rem">
+<div style="display:flex;flex-direction:column;align-items:center;gap:1rem">
+<div style="display:flex;align-items:center;gap:0.5rem">
+<span class="gradient-text" style="font-size:1.25rem;font-weight:700">Beards & Dragons</span>
+</div>
+</div>
+<div style="border-top:1px solid #374151;margin-top:1.5rem;padding-top:1.5rem;text-align:center">
+<p style="color:#6b7280;font-size:0.875rem;margin:0">© 2025 Beards & Dragons. Visit our <a href="https://legacy.drivethrurpg.com/browse/pub/13679/Eduardo-Camps" target="_blank" style="color:#a855f7;text-decoration:none">DriveThruRPG store</a>.</p>
+</div>
+</div>
+</footer>
+
+<script>
+document.getElementById('mobile-menu-button').addEventListener('click',function(){document.getElementById('mobile-menu').classList.toggle('show')});
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(a.getAttribute('href'));if(t){t.scrollIntoView({behavior:'smooth'});document.getElementById('mobile-menu').classList.remove('show')}})});
+if(window.innerWidth>=768){document.querySelector('.desktop-menu').style.display='flex';document.querySelector('.mobile-button').style.display='none'}
+window.addEventListener('resize',function(){if(window.innerWidth>=768){document.querySelector('.desktop-menu').style.display='flex';document.querySelector('.mobile-button').style.display='none'}else{document.querySelector('.desktop-menu').style.display='none';document.querySelector('.mobile-button').style.display='block'}});
+function sendEmail(){
+  var name = document.getElementById('contact-name').value;
+  var email = document.getElementById('contact-email').value;
+  var message = document.getElementById('contact-message').value;
+  
+  if(!name || !email || !message){
+    alert('Por favor completa todos los campos');
+    return;
+  }
+  
+  var subject = 'Contacto desde Beards & Dragons - ' + name;
+  var body = 'Nombre: ' + name + '%0D%0A' + 
+             'Email: ' + email + '%0D%0A%0D%0A' + 
+             'Mensaje:%0D%0A' + message;
+  
+  window.location.href = 'mailto:lthaakonsport@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + body;
+}
+</script>
+</body>
+</html>
